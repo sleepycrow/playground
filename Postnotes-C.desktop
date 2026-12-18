@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=Postnotes-C
+Exec=sailfish-qml Postnotes-C
+Name=Postnotes-C
+# translation example:
+# your app name in German locale (de)
+#
+# Remember to comment out the following line, if you do not want to use
+# a different app name in German locale (de).
+Name[de]=Postnotes-C
+
+[X-Sailjail]
+# Replace with your organization as a reverse domain name
+OrganizationName=org.myorg
+# ApplicationName does not have to be identical to Name
+ApplicationName=Postnotes-C
+# Add the required permissions here
+Permissions=
